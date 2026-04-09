@@ -1,0 +1,6 @@
+@Chatflow_HostAddress = http://localhost:5114
+
+GET {{Chatflow_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
